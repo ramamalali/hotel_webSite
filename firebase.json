@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "mountain-breeze",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
