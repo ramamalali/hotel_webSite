@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "public": "mountain-breeze",
+    "public": "public",
     "ignore": [
       "firebase.json",
       "**/.*",
