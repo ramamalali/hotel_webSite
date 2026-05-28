@@ -1,89 +1,372 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Welcome to Firebase Hosting</title>
+<html lang="en">
 
-    <!-- update the version number as needed -->
-    <script defer src="/__/firebase/12.13.0/firebase-app-compat.js"></script>
-    <!-- include only the Firebase features as you need -->
-    <script defer src="/__/firebase/12.13.0/firebase-auth-compat.js"></script>
-    <script defer src="/__/firebase/12.13.0/firebase-database-compat.js"></script>
-    <script defer src="/__/firebase/12.13.0/firebase-firestore-compat.js"></script>
-    <script defer src="/__/firebase/12.13.0/firebase-functions-compat.js"></script>
-    <script defer src="/__/firebase/12.13.0/firebase-messaging-compat.js"></script>
-    <script defer src="/__/firebase/12.13.0/firebase-storage-compat.js"></script>
-    <script defer src="/__/firebase/12.13.0/firebase-analytics-compat.js"></script>
-    <script defer src="/__/firebase/12.13.0/firebase-remote-config-compat.js"></script>
-    <script defer src="/__/firebase/12.13.0/firebase-performance-compat.js"></script>
-    <!-- 
-      initialize the SDK after all desired features are loaded, set useEmulator to false
-      to avoid connecting the SDK to running emulators.
-    -->
-    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- tajwal font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style2.css">
+    <link rel="stylesheet" href="./assets/css/navbarStyle.css">
+    <link rel="stylesheet" href="./assets/css/homeStyle.css">
+    <link rel="stylesheet" href="./assets/css/footerStyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
 
-    <style media="screen">
-      body { background: #ECEFF1; color: rgba(0,0,0,0.87); font-family: Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; }
-      #message { background: white; max-width: 360px; margin: 100px auto 16px; padding: 32px 24px; border-radius: 3px; }
-      #message h2 { color: #ffa100; font-weight: bold; font-size: 16px; margin: 0 0 8px; }
-      #message h1 { font-size: 22px; font-weight: 300; color: rgba(0,0,0,0.6); margin: 0 0 16px;}
-      #message p { line-height: 140%; margin: 16px 0 24px; font-size: 14px; }
-      #message a { display: block; text-align: center; background: #039be5; text-transform: uppercase; text-decoration: none; color: white; padding: 16px; border-radius: 4px; }
-      #message, #message a { box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); }
-      #load { color: rgba(0,0,0,0.4); text-align: center; font-size: 13px; }
-      @media (max-width: 600px) {
-        body, #message { margin-top: 0; background: white; box-shadow: none; }
-        body { border-top: 16px solid #ffa100; }
-      }
-    </style>
-  </head>
-  <body>
-    <div id="message">
-      <h2>Welcome</h2>
-      <h1>Firebase Hosting Setup Complete</h1>
-      <p>You're seeing this because you've successfully setup Firebase Hosting. Now it's time to go build something extraordinary!</p>
-      <a target="_blank" href="https://firebase.google.com/docs/hosting/">Open Hosting Documentation</a>
-    </div>
-    <p id="load">Firebase SDK Loading&hellip;</p>
+</head>
 
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        const loadEl = document.querySelector('#load');
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
-        // // The Firebase SDK is initialized and available here!
-        //
-        // firebase.auth().onAuthStateChanged(user => { });
-        // firebase.database().ref('/path/to/ref').on('value', snapshot => { });
-        // firebase.firestore().doc('/foo/bar').get().then(() => { });
-        // firebase.functions().httpsCallable('yourFunction')().then(() => { });
-        // firebase.messaging().requestPermission().then(() => { });
-        // firebase.storage().ref('/path/to/ref').getDownloadURL().then(() => { });
-        // firebase.analytics(); // call to activate
-        // firebase.analytics().logEvent('tutorial_completed');
-        // firebase.performance(); // call to activate
-        //
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+<body>
+    
+    <section class="be-header">
+        <div class="Navbar">
+            <div class="nav-content">
+                <div class="menu1">
+                    <div class="social">
+                        <a href="#"><img src="./assets/img/social/uil_facebook.png" alt="facebook" /></a>
+                        <a href="#"><img src="./assets/img/social/instagram.png" alt="instagram" /></a>
+                        <a href="#"><img src="./assets/img/social/uil_linkedin.png" alt="linkedin" /></a>
+                        <a href="#"><img src="./assets/img/social/youtube.png" alt="youtube" /></a>
+                    </div>
+                    <div class="link">
+                        <a href="#" class="active" data-tr="home">Home</a>
+                        <a href="./Explore.html" data-tr="explore">Explore</a>
+                        <a href="./booking.html" data-tr="booking">Booking</a>
+                    </div>
+                </div>
+                <button class="menu-moblie">
+                    <img src="./assets/img/icion/mobilebtn.png" alt="">
+                </button>
+                <div class="logo">
+                    <img src="./assets/img/logo.png" alt="logo" />
+                </div>
+                <div class="menu2">
+                    <div class="lang">
+                        <p class="ar" >AR</p>
+                        <span class="lang-line"></span>
+                        <p class="en" >En</p>
+                    </div>
+                    <div class="link">
+                        <a href="./gallery.html" data-tr="gallery">Gallery</a>
+                        <a href="./LearnMore.html" data-tr="blog">Blog</a>
+                        <a href="./ContactUs.html" data-tr="contact">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="menu3">
+                <div class="blur"></div>
+                <div class="link">
+                    <a href="#"  data-tr="home">Home</a>
+                    <a href="./Explore.html"  data-tr="explore">Explore</a>
+                    <a href="./booking.html"  data-tr="booking">Booking</a>
+                    <a href="./gallery.html"  data-tr="gallery">Gallery</a>
+                    <a href="./LearnMore.html"  data-tr="blog">Blog</a>
+                    <a href="./ContactUs.html"  data-tr="contact">Contact</a>
+                </div>
+                <p class="keep-3">Keep In Touch</p>
+                <div class="social">
+                    <a href="#"><img src="./assets/img/social/uil_facebook.png" alt="facebook" /></a>
+                    <a href="#"><img src="./assets/img/social/instagram.png" alt="instagram" /></a>
+                    <a href="#"><img src="./assets/img/social/uil_linkedin.png" alt="linkedin" /></a>
+                    <a href="#"><img src="./assets/img/social/youtube.png" alt="youtube" /></a>
+                </div>
+            </div>
+        </div>
+        <div class="be-hero">
+            <div class="be-heroContent">
+                <h1 class="be-hero-h1" data-tr="home-title">Feel The Breeze</h1>
+                <p class="be-hero-p1"  data-tr="home-title-scroll">Scroll To Discover</p>
+                <p class="be-hero-p2">Tap To Discover</p>
+                <a href="#be-ResortFa"><img class="scroll" src="./assets/img/icion/scroll.svg" alt="scroll icion"></a>
+            </div>
+        </div>
+        <div class="be-roomCard">
+            <div class="card">
+                <div class="card-img">
+                    <img src="./assets/img/cardIMG/CRoom1.jpg" alt="Room Img">
+                </div>
+                <div class="content">
+                    <h2 class="card-h2">Duplex Room</h2>
+                    <p class="card-p">2 floors suitable for families</p>
+                    <div class="card-bottom">
+                        <a class="btn--submit " href="./booking.html">Book Now</a>
+                        <div class="priceber">
+                            <p class="price">$300</p>
+                            <p class="time">Per Night</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img src="./assets/img/cardIMG/CRoom1.jpg" alt="Room Img">
+                </div>
+                <div class="content">
+                    <h2 class="card-h2">Duplex Room</h2>
+                    <p class="card-p">2 floors suitable for families</p>
+                    <div class="card-bottom">
+                        <a class="btn--submit " href="./booking.html">Book Now</a>
+                        <div class="priceber">
+                            <p class="price">$300</p>
+                            <p class="time">Per Night</p>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+             <div class="card">
+                <div class="card-img">
+                    <img src="./assets/img/cardIMG/CRoom1.jpg" alt="Room Img">
+                </div>
+                <div class="content">
+                    <h2 class="card-h2">Duplex Room</h2>
+                    <p class="card-p">2 floors suitable for families</p>
+                    <div class="card-bottom">
+                        <a class="btn--submit " href="./booking.html">Book Now</a>
+                        <div class="priceber">
+                            <p class="price">$300</p>
+                            <p class="time">Per Night</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        try {
-          let app = firebase.app();
-          let features = [
-            'auth', 
-            'database', 
-            'firestore',
-            'functions',
-            'messaging', 
-            'storage', 
-            'analytics', 
-            'remoteConfig',
-            'performance',
-          ].filter(feature => typeof app[feature] === 'function');
-          loadEl.textContent = `Firebase SDK loaded with ${features.join(', ')}`;
-        } catch (e) {
-          console.error(e);
-          loadEl.textContent = 'Error loading the Firebase SDK, check the console.';
-        }
-      });
-    </script>
-  </body>
+    <section class="be-ResortFa" id="be-ResortFa">
+        <div class="sec-header">
+            <div class="sec-title">
+                <h1 class="title" data-tr="home-facilities-title-h1"><span>RESORT</span> FACILITIES</h1>
+                <p class="desc" data-tr="home-facilities-para">With the best luxury spa, Gym and Pool experiences. </p>
+            </div>
+            <a class="btn--outline" href="./Explore.html" data-tr="home-facilities-more">Explore More</a>
+        </div>
+        <div class="clips" id="clips">
+            <div class=" clip clip1">
+                <img src="./assets/img/serivecIMG/GYM1.jpg" alt="">
+                <div class="content-clip">
+                    <h1 data-tr="home-facilities-GYM">GYM</h1>
+                    <p class="desc" data-tr="home-facilities-Gym-para">Never stop your daily activity</p>
+                </div>
+            </div>
+            <div class="clip clip2">
+                <img src="./assets/img/serivecIMG/SPA1.jpg" alt="">
+                <div class="content-clip">
+                    <h1 data-tr="home-facilities-SPA">SPA</h1>
+                    <p class="desc" data-tr="home-facilities-SPA-para">Relax in our massage room</p>
+                </div>
+            </div>
+            <div class="clip clip3">
+                <img src="./assets/img/serivecIMG/POOL1.jpg" alt="">
+                <div class="content-clip">
+                    <h1 data-tr="home-facilities-pool">Pool</h1>
+                    <p class="desc" data-tr="home-facilities-pool-para">Outdoor Pool & Indoor Pool</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="be-OurResidential">
+
+        <div class="sec-header">
+
+            <div class="sec-title">
+                <h1 class="title" data-tr="home-residential">Our Residential</h1>
+                <p class="desc" data-tr="home-residential-para">Experience the ultimate in comfortable living in our residential properties. </p>
+            </div>
+            <a class="btn-white" href="#" data-tr="home-residential-more">View More</a>
+        </div>
+
+        <div class="cards-container container1">
+            <div class="card1">
+                <div class="img-card">
+                    <img src="./assets/img//OurResidentialIMG/OurResidential.jpg" alt="">
+                </div>
+                <div class="card-text">
+                    <h1 class="card1-h1">Duplex Room</h1>
+                    <p class="card1-p">2 floors suitable for families</p>
+                    <p class="card1-p2">a
+                        Newly refurnished luxury accommodation with finest quality
+                        linen & quality decor. Air Conditioning Electric Blankets,
+                        Ironing Boards, Mini Bar, Flat Screen & Free In house Movies,
+                        WiFi and Housekeeping by request.
+                    </p>
+                    <div class="Advantages">
+                        <div class="Advantage">
+                            <img src="./assets/img/icion/person.png" alt="">
+                            <p>4 Persons</p>
+                        </div>
+                        <div class="Advantage">
+                            <img src="./assets/img/icion/room.png" alt="">
+                            <p>Room Services</p>
+                        </div>
+                        <div class="Advantage">
+                            <img src="./assets/img/icion/bed.png" alt="">
+                            <p>Kingsize Bed</p>
+                        </div>
+                        <div class="Advantage">
+                            <img src="./assets/img/icion/tv.png" alt="">
+                            <p>TV</p>
+                        </div>
+                    </div>
+                    <div class="book">
+                        <a href="./booking.html" class="btn--submit">Book Now</a>
+                        <p><span>$500</span>Per Night</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="be-info">
+        <div class="sec-header">
+            <div class="numbers">
+                <div class="number">
+                    <p class="num">300+</p>
+                    <p class="type" data-tr="over-view-employee">Employee</p>
+                </div>
+                <div class="number">
+                    <p class="num">10k+</p>
+                    <p class="type" data-tr="over-view-clients">Happy Clients</p>
+                </div>
+                <div class="number">
+                    <p class="num">5000+</p>
+                    <p class="type" data-tr="over-view-people">People Capacity</p>
+                </div>
+                <div class="number">
+                    <p class="num">3000+</p>
+                    <p class="type" data-tr="over-view-statics">Any statics</p>
+                </div>
+            </div>
+            <div class="video">
+                <!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/IkklQnHBBIA?si=gAOFH57Q4yUeViJ5"
+                 title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
+                 encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe> -->
+            </div>
+        </div>
+    </section>
+
+    <section class="be-OurRestaurants">
+
+        <div class="sec-header">
+            <div class="sec-title">
+                <h1 class="title" data-tr="home-resturants" ><span>Our</span> Restaurants</h1>
+                <p class="desc" data-tr="home-resturants-para">We're thrilled to serve you and we hope you have a wonderful dining experience. </p>
+            </div>
+            <a class="btn--outline" href="./Explore.html" data-tr="home-resturants-more">Explore More</a>
+        </div>
+        <div class="cards-container container2">
+            <div class="card2">
+                <div class="img-card">
+                    <img src="./assets/img/RESORTFACILITIES/1.jpg" alt="">
+                </div>
+                <div class="card-text">
+                    <h1 class="card2-h1" data-tr="home-resturants-main-rest-title">Main Restaurant</h1>
+                    <p class="card2-p" data-tr="home-resturants-main-rest-position">at the 3rd floor</p>
+                    <p class="card2-p2" data-tr="home-resturants-main-rest-describe">
+                        We warmly welcome you to our restaurant, where we strive to create an unparalleled dining
+                        experience that delights the senses and nourishes the soul.
+                        Our team of culinary experts is dedicated to sourcing only the freshest and highest quality
+                        ingredients, preparing each dish with care and attention to detail.Thank you for choosing our
+                        restaurant for your dining pleasure.
+                        We are honored to have you as our guest and look forward to serving you again soon.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card2">
+                <div class="img-card">
+                    <img src="./assets/img/RESORTFACILITIES/2.jpg" alt="">
+                </div>
+                <div class="card-text">
+                    <h1 class="card2-h1" data-tr="home-resturants-qasab-rest-title">Qasab Restaurant</h1>
+                    <p class="card2-p" data-tr="home-resturants-qasab-rest-position">in the fresh air</p>
+                    <p class="card2-p2" data-tr="home-resturants-qasab-rest-describe">
+                        As you peruse our menu, you'll discover an array of exquisite dishes that showcase the finest
+                        flavors and textures. . Our chefs are passionate about creating culinary masterpieces that are
+                        not only delicious but also visually stunning. To complement our menu, we offer an extensive
+                        wine list that features a selection of the finest local and international wines. Our
+                        knowledgeable staff are happy to assist you in selecting the perfect wine to enhance your meal
+                        and elevate your dining experience.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+
+
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <img class="logo" src="./assets/img/logo2.png" alt="">
+            <div class="links">
+                <ul class="LinkList">
+                    <li>
+                        <h3 data-tr="footer-information-title">INFORMATION</h3>
+                    </li>
+                    <li><a href="./LearnMore.html" data-tr="footer-information-about">ABOUT US</a></li>
+                    <li><a href="./LearnMore.html" data-tr="footer-information-blog">BLOG</a></li>
+                    <li><a href="./ContactUs.html" data-tr="footer-information-contact">Contact Us</a></li>
+                </ul>
+                <ul class="LinkList">
+                    <li>
+                        <h3 data-tr="footer-links-title">LINKS TO HELP</h3>
+                    </li>
+                    <li>
+                        <a href="./Explore.html#FACILITIES" data-tr="footer-links-facilities">FACILITIES</a>
+                    </li>
+                    <li>
+                        <a href="./booking.html#RESIDENTIAL" data-tr="footer-links-residential">RESIDENTIAL</a>
+                    </li>
+                    <li>
+                        <a href="./gallery.html" data-tr="footer-links-gallery">Gallery</a>
+                    </li>
+                </ul>
+                <ul class="LinkList">
+                    <li>
+                        <h3 data-tr="footer-contact-title">CONTACT</h3>
+                    </li>
+                    <li>
+                        <p><img src="./assets/img/icion/phone.png" alt="phone icion"> 944 000 111</p>
+                    </li>
+                    <li>
+                        <p>mountainbeeeze@gmail.com</p>
+                    </li>
+                    <li class="lTalk-li "><a class="lTalk" href="./ContactUs.html" data-tr="footer-contact-talk">Let’s Talk</a></li>
+                </ul>
+                <ul class="LinkList">
+                    <li>
+                        <h3 class="keep" data-tr="footer-keep-in-touch-title">KEEP IN TOUCH</h3>
+                    </li>
+                    <li class="social2">
+                        <a href="#">
+                            <img src="./assets/img/social/uil_facebook.png" alt="" />
+                        </a>
+                        <a href="#">
+                            <img src="./assets/img/social/instagram.png" alt="" />
+                        </a>
+                        <a href="#">
+                            <img src="./assets/img/social/uil_linkedin.png" alt="" />
+                        </a>
+                        <a href="#">
+                            <img src="./assets/img/social/youtube.png" alt="" />
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+ 
+        </div>
+    </footer>
+    <script src="./assets/js/nav.js"></script>
+    <script src="./assets/js/home.js"></script>
+    <script src="./assets/js/translation.js"></script>
+</body>
 </html>
